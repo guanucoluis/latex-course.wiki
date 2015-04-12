@@ -1,7 +1,7 @@
 
 # Introducción
 
-El curso de LaTeX ([latex-course](https://github.com/guanucoluis/latex-course)) fue escrita originalmente por [John Lees-Miller](https://github.com/jdleesmiller) y permite introducir al uso lenguaje de edición de documentos en alta calidad utilizando la herramienta LaTeX.
+El [curso de LaTeX](https://github.com/guanucoluis/latex-course) fue escrita originalmente por [John Lees-Miller](https://github.com/jdleesmiller) y permite introducir al uso lenguaje de edición de documentos en alta calidad utilizando la herramienta LaTeX.
 
 ## Requerimientos
 
