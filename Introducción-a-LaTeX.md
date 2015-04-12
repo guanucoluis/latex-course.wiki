@@ -18,7 +18,7 @@ La plataforma Overleaf permite realizar la edición de códigos LaTeX y observar
 
 El curso, al igual que toda su documentación, está pensado para ser distribuida en forma libre. Por lo que sería contradictorio que las herramientas informáticas utilizadas no lo sean. 
 
-LaTeX se encuentra licenciado con la [Licencia Pública del Proyecto LaTeX (LPPL)](http://www.latex-project.org/lppl/). Si bien esta licencia presenta algunas incompatibilidades con la [Licencia Pública General (GPL)](https://www.gnu.org/copyleft/gpl.html), se la considera una licencia que otorga permisos al usuario y se la considera software libre por la comunidad. Para un análisis de las incompatibilidades de la licencia LPPL con la GPL vea el este [link](https://www.gnu.org/philosophy/license-list.html).
+La [Licencia Pública del Proyecto LaTeX (LPPL)](http://www.latex-project.org/lppl/) presenta algunas incompatibilidades con la [Licencia Pública General (GPL)](https://www.gnu.org/copyleft/gpl.html). Pero se la considera una licencia que otorga permisos (libertad) a usuario y es por eso que se la categoriza como software libre. Desde la [Fundación para el Software Libre](https://www.fsf.org/es) se realizó un análisis de las incompatibilidades de la licencia LPPL con la GPL. Para ver más información visite este [link](https://www.gnu.org/philosophy/license-list.html).
 
 Un requerimiento que se plantea al comienzo del curso es la utilización de un sistema operativo [GNU/Linux](http://es.wikipedia.org/?title=GNU/Linux). Se optó por utilizar el sistema operativo [Ubuntu 14.04](http://releases.ubuntu.com/14.04/). Sobre este sistema se deberán instalar algunos paquetes para que podamos compilar nuestros documentos LaTeX.
 Si no tienes conocimiento del manejo los sistemas operativos GNU/Linux. ¡No te preocupes! La idea es poder introducirte en estos sistemas. La elección del sistema operativo no fue una cuestión trivial, pues así como LaTeX, muchos otros software son fáciles de integrar con la forma en que trabaja los sistemas operativos libres. A medida que avancemos en el curso, te darás cuenta de lo fácil que es manejar archivos y controlar el flujo de programación. 
@@ -73,9 +73,11 @@ Dos libros que pueden descargarse en forma libre son:
 
 - "La introducción no-tan-corta a LATEX2ε" por por Tobias Oetiker Hubert Partl, Irene Hyna y Elisabeth Schlegl. La descarga de este libro es desde el siguiente [link](http://mirrors.ctan.org/info/lshort/spanish/lshort-a4.pdf).
 
-- "Wikibooks LaTeX" http://en.wikibooks.org/wiki/LaTeX
-
 Existen muchísimos libros más tanto en español como en inglés. Pero se decidió dejar estos dos como referencias básicas. Se espera que al tomar el curso puedan descubrir más bibliografía y hacer un aporte tanto para sus compañeros como para mejorar el curso.
+
+- "WIKIBOOKS LaTeX" http://en.wikibooks.org/wiki/LaTeX
+
+La WIKIBOOKS de LaTeX no clasifica como libro pero el contenido y la forma en que está diseñada hace que sea una excelente referencia bibliográfica. 
 
 ## Soporte de la Comunidad
 
@@ -85,4 +87,24 @@ Existen muchas páginas donde se da soporte para consultas referentes a LaTeX. L
 
 # Editores para LaTeX y otras yerbas
 
-Es importante encontrar un buen editor de texto
+## Editores de Texto
+La necesidad de un editor de un lenguaje de programación siempre es una cuestión importante. También sucede lo mismo cuando realiza la edición de documentos con editores tradicionales como el LibreOffice o Microsoft Word. En fin, trata de utilizar la herramienta informática más cómoda y ofrezca prestaciones a fines de facilitarle la programación/redacción.
+
+En LaTeX, al ser un lenguaje de programación, existen varios editores que ofrecen una gran variedad de funcionalidades. Las opciones, en esta introducción al lenguaje, son:
+- [Emacs + AucTeX](http://emacswiki.org/emacs/AUCTeX)
+- [TexMaker](http://www.xm1math.net/texmaker/)
+- [TexStudio](http://texstudio.sourceforge.net/)     
+- [TexWorks](https://sourceforge.net/projects/texworks.mirror/)
+La que se recomienza es la utilización del editor [Emacs](https://www.gnu.org/software/emacs/) con el paquete [AucTeX](https://www.gnu.org/software/auctex/). La preferencia por Emacs se debe al potencial que tiene este editor de texto para integrar con otros lenguajes de programación. Además de la variedad de combinaciones de teclas que caracteriza a este editor. Para una introducción a Emacs vea el siguiente [PDF](http://es.tldp.org/Tutoriales/doc-tutorial-emacs/intro_emacs.pdf).
+
+Como se dijo anteriormente, Emacs presenta una gran cantidad de comandos que son útiles a la hora de programar. La mayoría de estos comandos se los puede ver en la siguiente [carta de referencias de Emacs](https://www.gnu.org/software/emacs/refcards/pdf/refcard.pdf). Y también se dispone de una [carta de referencias para AucTeX](ftp://ftp.gnu.org/gnu/auctex/11.86-extra/tex-ref.pdf).
+
+## Editores de Imágenes
+LaTeX nos permite obtener documentos de alta calidad. Entonces, no podría ser menos la edición de las imágenes que en nuestros documentos vayan a ser incluidas. 
+
+En la mayoría de las veces que se quiere incluir una imagen en nuestros documentos la primera opción nunca es hacerla por nuestra cuenta. Es decir, se piensa en capturar la imagen que vemos y luego, sin procesamiento, incrustarlo en nuestro editor de texto. Lo que se tratará en este curso es ver la forma más elegante de salvar esta situación. 
+
+Aquí se hablará sobre los [gráficos vectoriales](http://es.wikipedia.org/wiki/Gr%C3%A1fico_vectorial). Este concepto hace referencia a que el gráfico se encuentra formado por vectores y figuras geométrica. Es decir, tenemos la posibilidad de reproducir estas figuras en forma sencilla con la información que ellas disponen. Esto es muy diferente al tratado de imágenes como las .png o .jpg que son formatos comprimidos que están compuestos de arreglos de puntos que tienen una limitación en su nitidez y esta está ligada a su tamaño de archivo.
+
+La herramienta para la edición de imágenes vectoriales que se utilizará es [Inkscape](https://inkscape.org/es/). Existe material bibliográfico para el manejo de la herramienta que puede ser obtenidos desde el siguiente [link](https://inkscape.org/es/aprende/libros/).
+
