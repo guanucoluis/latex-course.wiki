@@ -10,10 +10,9 @@ En el curso se podrá utilizar dos plataformas distintas. Una es la plataforma [
 ### Overleaf
 La plataforma Overleaf permite realizar la edición de códigos LaTeX y observar automáticamente la salida de los mismos.
 
-# Software
+## Software
 Los software necesario podrían instalarse con el siguiente código
-`sudo apt-get install emacs auctex texlive-full`
 
-## Software 
+`sudo apt-get install emacs auctex texlive-full`
 
 
